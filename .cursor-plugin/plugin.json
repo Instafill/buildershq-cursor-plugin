@@ -1,0 +1,14 @@
+{
+  "name": "buildershq",
+  "version": "1.0.0",
+  "description": "Keyword volumes and ideas, Search Console and Bing reports, YouTube, Google Maps, app store and website traffic numbers for your agent, from one remote MCP server. Sign in with Google.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "homepage": "https://buildershq.net",
+  "repository": "https://github.com/Instafill/buildershq-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "keyword research", "search console", "bing webmaster", "indexnow", "youtube", "google maps", "app store", "analytics", "marketing"],
+  "logo": "assets/logo.png"
+}
