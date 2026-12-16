@@ -1,0 +1,13 @@
+{
+  "name": "buildershq",
+  "version": "1.0.0",
+  "description": "Keyword volumes and ideas, Search Console and Bing reports, YouTube, Google Maps, app store and website traffic numbers for your agent. Sign in with Google.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "homepage": "https://buildershq.net",
+  "repository": "https://github.com/Instafill/buildershq-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

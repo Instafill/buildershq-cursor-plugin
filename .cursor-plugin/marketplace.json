@@ -1,0 +1,29 @@
+{
+  "name": "buildershq",
+  "owner": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "plugins": [
+    {
+      "name": "buildershq",
+      "source": "plugins/buildershq",
+      "description": "Keyword volumes and ideas, Search Console and Bing reports, YouTube, Google Maps, app store and website traffic numbers for your agent. Sign in with Google."
+    },
+    {
+      "name": "buildershq-search-console",
+      "source": "plugins/buildershq-search-console",
+      "description": "Your own Google Search Console data: clicks, queries, pages, URL inspection and sitemaps."
+    },
+    {
+      "name": "buildershq-keyword-planner",
+      "source": "plugins/buildershq-keyword-planner",
+      "description": "Keyword research with search volumes, keyword ideas and ad forecasts from Google Keyword Planner and Microsoft Advertising."
+    },
+    {
+      "name": "buildershq-seo-backlinks",
+      "source": "plugins/buildershq-seo-backlinks",
+      "description": "Find sites that publish guest posts by niche, Domain Rating, traffic, audience country and language, with SEO numbers and listed price."
+    }
+  ]
+}

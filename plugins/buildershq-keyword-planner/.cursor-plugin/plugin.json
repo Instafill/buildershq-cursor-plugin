@@ -1,0 +1,13 @@
+{
+  "name": "buildershq-keyword-planner",
+  "version": "1.0.0",
+  "description": "Keyword research with search volumes, keyword ideas and ad forecasts from Google Keyword Planner and Microsoft Advertising.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "homepage": "https://buildershq.net",
+  "repository": "https://github.com/Instafill/buildershq-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

@@ -1,34 +1,59 @@
-# Builders HQ plugin
+# Builders HQ plugins
 
-Builders HQ gives your coding agent real marketing and growth numbers instead of guesses, from one remote MCP server at `https://buildershq.net/mcp`.
+## Builders HQ
 
-## What you can ask
+Keyword volumes and ideas, Search Console and Bing reports, YouTube, Google Maps, app store and website traffic numbers for your agent. Sign in with Google.
 
-- **Keyword research**: monthly search volumes, keyword ideas, competition and bid ranges from Google Ads Keyword Planner and Microsoft Advertising, for any country and language.
-- **Ad forecasts**: expected clicks, average CPC and cost for a set of keywords. Nothing is created or spent.
-- **Your sites on Google and Bing**: Search Console and Bing Webmaster Tools performance by query, page, country and date, URL Inspection, sitemaps and inbound links.
-- **Faster indexing**: tell Bing and the other IndexNow engines about changed pages; submit sitemaps.
-- **YouTube**: public numbers for any channel or video, search results, comments, and your own channel's analytics.
-- **Google Maps**: places with ratings, review counts, contacts, hours and reviews.
-- **App stores**: search the App Store and Google Play, and check whether an app name and its domains are free.
-- **Website traffic**: Cloudflare and Vercel Web Analytics by page, country, referrer and device.
+Server: `https://buildershq.net/mcp`
 
-Examples:
+Sign in with Google when your agent first connects (OAuth; no API key to copy). Connect your own sites and channels at https://buildershq.net/account. There is a free daily allowance.
 
-- "How many people in the US search for \"seo tools\" and \"mcp server\" each month?"
-- "Which queries brought clicks to my site last week, and which pages lost them?"
-- "I just shipped /pricing and /blog/launch: tell the search engines."
-- "Is the app name Trailmix free on the App Store and Google Play?"
+Try asking:
 
-## Setup
+- How many people in the US search for "seo tools" each month?
+- Is the app name Trailmix free on the App Store and Google Play?
 
-Install the plugin, then sign in with Google when your agent first connects (OAuth; no API key to copy). Keyword, YouTube, Google Maps and app store questions work right away. To ask about your own sites, channels or traffic, connect Search Console, Bing Webmaster Tools, YouTube, Cloudflare or Vercel on your account page at <https://buildershq.net/account>.
+## Search Console by Builders HQ
 
-Only five tools change anything (submitting URLs, adding or removing a sitemap, adding or removing a site), and only when you ask. There is a free daily allowance; [Pro](https://buildershq.net/account) raises the limits.
+Your own Google Search Console data: clicks, queries, pages, URL inspection and sitemaps.
+
+Server: `https://buildershq.net/mcp/google-search-console`
+
+Sign in with Google when your agent first connects (OAuth; no API key to copy). Connect Search Console at https://buildershq.net/account.
+
+Try asking:
+
+- Which queries lost the most clicks against the month before?
+- Is https://example.com/pricing indexed?
+
+## Keyword Planner by Builders HQ
+
+Keyword research with search volumes, keyword ideas and ad forecasts from Google Keyword Planner and Microsoft Advertising.
+
+Server: `https://buildershq.net/mcp/keyword-research`
+
+Sign in with Google when your agent first connects (OAuth; no API key to copy). There is a free daily allowance.
+
+Try asking:
+
+- Monthly searches and bid range for "mcp server" in the US
+- 15 keyword ideas for "meal prep" with at least 1,000 searches
+
+## SEO Backlinks by Builders HQ
+
+Find sites that publish guest posts by niche, Domain Rating, traffic, audience country and language, with SEO numbers and listed price.
+
+Server: `https://buildershq.net/mcp/seo-backlinks`
+
+Sign in with Google when your agent first connects (OAuth; no API key to copy).
+
+Try asking:
+
+- DR 40+ health blogs with mostly US readers, dofollow, under $200
 
 ## Links
 
-- Website: <https://buildershq.net>
-- Privacy: <https://buildershq.net/privacy>
-- Terms: <https://buildershq.net/terms>
+- Website: https://buildershq.net
+- Privacy: https://buildershq.net/privacy
+- Terms: https://buildershq.net/terms
 - Support: support@buildershq.net

@@ -1,0 +1,13 @@
+{
+  "name": "buildershq-search-console",
+  "version": "1.0.0",
+  "description": "Your own Google Search Console data: clicks, queries, pages, URL inspection and sitemaps.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "homepage": "https://buildershq.net",
+  "repository": "https://github.com/Instafill/buildershq-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}
